@@ -10,8 +10,8 @@ func main() {
 	fmt.Println("Network requests")
 }
 
-// func checkError(err error) {
-// 	if err != nil {
-// 		panic(err)
-// 	}
-// }
+func checkError(err error) {
+	if err != nil {
+		panic(err)
+	}
+}
